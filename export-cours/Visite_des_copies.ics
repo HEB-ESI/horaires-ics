@@ -3,16 +3,78 @@ VERSION:2.0
 PRODID;LANGUAGE=fr:Copyright Index-Education - HYPERPLANNING 2026
 METHOD:PUBLISH
 X-CALSTART:20260914T000000Z
-X-CALEND:20270102T000000Z
+X-CALEND:20270130T000000Z
 X-WR-CALNAME;LANGUAGE=fr:HYP - Visite des copies - du 14 septembre 2026 au 
- 02 janvier 2027
+ 30 janvier 2027
 X-WR-CALDESC;LANGUAGE=fr:Emploi du temps de Visite des copies généré par le
-  logiciel HP (©INDEX ÉDUCATION) le 26 nov. 2026 - Haute Ecole Bruxelles Br
+  logiciel HP (©INDEX ÉDUCATION) le 30 nov. 2026 - Haute Ecole Bruxelles Br
  abant - Département Informatique - valable sur la période du 14 septembre 
- 2026 au 02 janvier 2027 - Semaines : semaine 38 - 53
+ 2026 au 30 janvier 2027 - Semaines : semaine 38 - 4
 BEGIN:VEVENT
 CATEGORIES:HYPERPLANNING
-DTSTAMP:20261126T124507Z
+DTSTAMP:20261130T102902Z
+LAST-MODIFIED:20261106T103255Z
+UID:Cours-5440-20-Visite_des_copies-Index-Education
+DTSTART:20270128T080000Z
+DTEND:20270128T110000Z
+SUMMARY;LANGUAGE=fr:Visite des copies - ABS - ABSIL Romain\, AWA - AHMED Wa
+ ssim\, ZAT - ATTAOUIL Zakaria\, MBA - BASTREGHI Monica\, ABE - BELFKIH Abd
+ errahmen\, PBT - BETTENS Pierre\, BIS - BISCHOP Patrick\, MBO - BODIN More
+ l\, DBO - BOIGELOT Denis\, BCH - CHOQUET Benoît\, MCD - CODUTTI Marco\, CU
+ V - CUVELIER Geneviève\, JCZ - CZYZ Jacek\, JDK - DEKEYSER Justin\, SDR - 
+ DROBISZ Sébastien\, AEL - EL HAMAN ABDESELAM\, EFA - FALKENAUER Emanuel\, 
+ MHI - HADJILI Mohamed\, HAL - HALLAL Amine\, PHA - HAUWEELE Pierre\, QHB -
+  HOUBEN Quentin\, JLC - LECHIEN Jonathan\, CLG - LEIGNEL Christine\, SMS -
+  MASSON Sébastien\, BMO - MOTRY Bruno\, DNA - NABET David\, TNI - NICODEME
+  Thibaut\, ROU - OUESLATI Rami\, DPP - PAPADIMITRIOU Dimitrios\, RPE - PET
+ IT ROBIN\, APO - POLLARIS Arnaud\, SRE - REXHEP Selim\, NRI - RICHARD Nico
+ las\, ARO - ROUSSEAU Anne\, MSA - SASSOLAS Mathieu\, BSC - SCHILTZ Benoît\
+ , HSE - SERHANI Hamza\, SRV - SERVAIS Frédéric\, JST - STANOJEVIC Jovana\,
+  NVS - VANSTEENKISTE Nicolas\, MWA - WAHID Moussa - A111\, A112\, A121\, A
+ 122\, A131\, A132\, A211\, A212\, A221\, A222\, A231\, A232\, A311\, A312\
+ , A321\, A322\, A331\, A332\, C111\, C112\, C121\, C122\, C131\, C211\, C2
+ 12\, C221\, C222\, C231\, C232\, C311\, E111\, E112\, E121\, E122\, E211\,
+  E212\, E221\, E311
+DESCRIPTION;LANGUAGE=fr:Matière : Visite des copies\nEnseignants : ABS - AB
+ SIL Romain\, AWA - AHMED Wassim\, ZAT - ATTAOUIL Zakaria\, MBA - BASTREGHI
+  Monica\, ABE - BELFKIH Abderrahmen\, PBT - BETTENS Pierre\, BIS - BISCHOP
+  Patrick\, MBO - BODIN Morel\, DBO - BOIGELOT Denis\, BCH - CHOQUET Benoît
+ \, MCD - CODUTTI Marco\, CUV - CUVELIER Geneviève\, JCZ - CZYZ Jacek\, JDK
+  - DEKEYSER Justin\, SDR - DROBISZ Sébastien\, AEL - EL HAMAN ABDESELAM\, 
+ EFA - FALKENAUER Emanuel\, MHI - HADJILI Mohamed\, HAL - HALLAL Amine\, PH
+ A - HAUWEELE Pierre\, QHB - HOUBEN Quentin\, JLC - LECHIEN Jonathan\, CLG 
+ - LEIGNEL Christine\, SMS - MASSON Sébastien\, BMO - MOTRY Bruno\, DNA - N
+ ABET David\, TNI - NICODEME Thibaut\, ROU - OUESLATI Rami\, DPP - PAPADIMI
+ TRIOU Dimitrios\, RPE - PETIT ROBIN\, APO - POLLARIS Arnaud\, SRE - REXHEP
+  Selim\, NRI - RICHARD Nicolas\, ARO - ROUSSEAU Anne\, MSA - SASSOLAS Math
+ ieu\, BSC - SCHILTZ Benoît\, HSE - SERHANI Hamza\, SRV - SERVAIS Frédéric\
+ , JST - STANOJEVIC Jovana\, NVS - VANSTEENKISTE Nicolas\, MWA - WAHID Mous
+ sa\nTD : A111\, A112\, A121\, A122\, A131\, A132\, A211\, A212\, A221\, A2
+ 22\, A231\, A232\, A311\, A312\, A321\, A322\, A331\, A332\, C111\, C112\,
+  C121\, C122\, C131\, C211\, C212\, C221\, C222\, C231\, C232\, C311\, E11
+ 1\, E112\, E121\, E122\, E211\, E212\, E221\, E311\n
+X-ALT-DESC;FMTTYPE=text/html:Matière : Visite des copies<br/>Enseignants : 
+ ABS - ABSIL Romain\, AWA - AHMED Wassim\, ZAT - ATTAOUIL Zakaria\, MBA - B
+ ASTREGHI Monica\, ABE - BELFKIH Abderrahmen\, PBT - BETTENS Pierre\, BIS -
+  BISCHOP Patrick\, MBO - BODIN Morel\, DBO - BOIGELOT Denis\, BCH - CHOQUE
+ T Benoît\, MCD - CODUTTI Marco\, CUV - CUVELIER Geneviève\, JCZ - CZYZ Jac
+ ek\, JDK - DEKEYSER Justin\, SDR - DROBISZ Sébastien\, AEL - EL HAMAN ABDE
+ SELAM\, EFA - FALKENAUER Emanuel\, MHI - HADJILI Mohamed\, HAL - HALLAL Am
+ ine\, PHA - HAUWEELE Pierre\, QHB - HOUBEN Quentin\, JLC - LECHIEN Jonatha
+ n\, CLG - LEIGNEL Christine\, SMS - MASSON Sébastien\, BMO - MOTRY Bruno\,
+  DNA - NABET David\, TNI - NICODEME Thibaut\, ROU - OUESLATI Rami\, DPP - 
+ PAPADIMITRIOU Dimitrios\, RPE - PETIT ROBIN\, APO - POLLARIS Arnaud\, SRE 
+ - REXHEP Selim\, NRI - RICHARD Nicolas\, ARO - ROUSSEAU Anne\, MSA - SASSO
+ LAS Mathieu\, BSC - SCHILTZ Benoît\, HSE - SERHANI Hamza\, SRV - SERVAIS F
+ rédéric\, JST - STANOJEVIC Jovana\, NVS - VANSTEENKISTE Nicolas\, MWA - WA
+ HID Moussa<br/>TD : A111\, A112\, A121\, A122\, A131\, A132\, A211\, A212\
+ , A221\, A222\, A231\, A232\, A311\, A312\, A321\, A322\, A331\, A332\, C1
+ 11\, C112\, C121\, C122\, C131\, C211\, C212\, C221\, C222\, C231\, C232\,
+  C311\, E111\, E112\, E121\, E122\, E211\, E212\, E221\, E311<br/>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HYPERPLANNING
+DTSTAMP:20261130T102902Z
 UID:Ferie-75-Visite_des_copies-Index-Education
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261103
@@ -20,7 +82,7 @@ SUMMARY;LANGUAGE=fr:Vacances
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:HYPERPLANNING
-DTSTAMP:20261126T124507Z
+DTSTAMP:20261130T102902Z
 UID:Ferie-76-Visite_des_copies-Index-Education
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
@@ -28,10 +90,10 @@ SUMMARY;LANGUAGE=fr:Férié
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:HYPERPLANNING
-DTSTAMP:20261126T124507Z
+DTSTAMP:20261130T102902Z
 UID:Ferie-77-Visite_des_copies-Index-Education
 DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
 SUMMARY;LANGUAGE=fr:Vacances
 END:VEVENT
 END:VCALENDAR
